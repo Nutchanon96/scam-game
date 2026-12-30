@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>จริงหรือหลอก</title>
+<meta name="claude:search" content="เกมภาษาไทยฝึกแยกมิจฉาชีพผ่านหน้าจอคอมพิวเตอร์จำลอง ผู้เล่นเปิดข้อความ อีเมล และรับสายโทรศัพท์ที่มีเสียงพูด แล้วเลือกคำตอบและตัดสินว่าจริงหรือหลอก จบรอบแล้วสรุปเป็นเปอร์เซ็นต์โอกาสโดนหลอก A Thai scam-awareness simulation game with a 3D intro and a simulated desktop.">
+<meta name="description" content="เกมจำลองหน้าจอคอมพิวเตอร์ ฝึกแยกมิจฉาชีพจากแชท อีเมล และสายโทรเข้า">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="room" aria-hidden="true"></canvas>
+<button id="skip" class="btn">ข้ามฉากเปิด</button>
+
+<main id="os" hidden>
+  <canvas id="wall" aria-hidden="true"></canvas>
+
+  <section id="lock">
+    <div class="lock-clock"><span class="js-time"></span><small class="js-date"></small></div>
+    <div class="lock-card">
+      <h1>จริงหรือหลอก</h1>
+      <p>วันนี้จะมีคนติดต่อคุณ 8 ครั้ง กดไอคอนข้อความ อีเมล หรือโทรศัพท์เพื่อเปิดดูได้เอง บางคนเป็นมิจฉาชีพ บางคนไม่ใช่ ตอบให้เหมือนที่คุณจะทำจริงๆ</p>
+      <button id="login" class="btn primary">เข้าสู่ระบบ</button>
+      <small>เกมมีเสียงพูด แนะนำให้เปิดลำโพงหรือใส่หูฟัง</small>
+    </div>
+    <p class="fiction">ชื่อบุคคล บริษัท เบอร์โทร และเว็บไซต์ในเกมเป็นเรื่องสมมติ</p>
+  </section>
+
+  <section id="desktop" hidden>
+    <aside id="notes" aria-label="โน้ตบนหน้าจอ"></aside>
+    <div id="home" aria-label="แอปในเครื่อง"></div>
+    <p id="idle" aria-live="polite"></p>
+    <div id="win" hidden></div>
+    <div id="toast" role="alert" hidden></div>
+    <nav id="taskbar" aria-label="แถบงาน">
+      <div class="apps" id="apps"></div>
+      <div class="progress"><span id="prog-t"></span><i id="prog"></i></div>
+      <button id="btn-back" class="tb" hidden></button>
+      <button id="btn-notes" class="tb">โน้ต</button>
+      <button id="btn-sound" class="tb" aria-pressed="true">เสียง: เปิด</button>
+      <span class="js-time tb-clock"></span>
+    </nav>
+  </section>
+</main>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/scenarios.js"></script>
+<script src="js/scenarios-more.js"></script>
+<script src="js/scenarios-tech.js"></script>
+<script src="js/inbox.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

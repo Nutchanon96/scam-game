@@ -1,0 +1,7 @@
+{
+  "name": "scam-game-tools",
+  "private": true,
+  "type": "module",
+  "scripts": { "voices": "node make-voices.mjs" },
+  "dependencies": { "msedge-tts": "2.1.1" }
+}
